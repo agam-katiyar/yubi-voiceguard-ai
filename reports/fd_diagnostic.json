@@ -1,0 +1,93 @@
+{
+  "timestamp_utc": "2026-12-05T21:10:17.438826+00:00",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "affinity_vcpus": 3,
+    "cgroup_cpu_max": "200000 100000",
+    "cgroup_memory_max": "8589934592",
+    "memory_total": "10207456 kB"
+  },
+  "levels": [
+    {
+      "clients": 1,
+      "requests": 240,
+      "warmup": 12,
+      "wall_s": 11.5568,
+      "status": {
+        "200": 240
+      },
+      "errors": 0,
+      "successful_rps": 20.767,
+      "attempted_rps": 20.767,
+      "success_latency_ms": {
+        "p50": 47.981,
+        "p95": 51.938,
+        "p99": 52.177
+      },
+      "all_latency_ms": {
+        "p50": 47.981,
+        "p95": 51.938,
+        "p99": 52.177
+      },
+      "mean_success_latency_ms": 48.124,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        252,
+        252
+      ],
+      "checkpoint_db_bytes": 372736,
+      "bytes_per_audit": 1479.1
+    },
+    {
+      "clients": 5,
+      "requests": 240,
+      "warmup": 12,
+      "wall_s": 2.384,
+      "status": {
+        "200": 240
+      },
+      "errors": 0,
+      "successful_rps": 100.67,
+      "attempted_rps": 100.67,
+      "success_latency_ms": {
+        "p50": 48.015,
+        "p95": 55.601,
+        "p99": 63.067
+      },
+      "all_latency_ms": {
+        "p50": 48.015,
+        "p95": 55.601,
+        "p99": 63.067
+      },
+      "mean_success_latency_ms": 49.127,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        252,
+        252
+      ],
+      "checkpoint_db_bytes": 372736,
+      "bytes_per_audit": 1479.1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# AI assistance audit
+
+Codex designed and implemented the project from the starter kit. Entries below record observed errors, the correction and the check that exercised it. Test and benchmark outputs come from execution.
+
+- Dashboard testing. The first generated test called AppTest.segmented_control, which does not exist in pinned Streamlit 1.51.0. The live-API test raised AttributeError after rendering the overview. The console now uses a horizontal radio group with the supported test API. Running .venv/bin/python -m pytest -q tests/test_dashboard.py passed and exercised all three views.
+
+- Benchmark transport. The generated harness passed a TCP listener to Uvicorn's --fd option. Inspection of uvicorn/server.py showed it reopens that descriptor as AF_UNIX. With 240 requests at one client, p50 was 47.981 ms. After explicitly passing a correctly typed socket to Server.run, p50 was 5.205 ms on the same workload. Both diagnostic JSON reports are retained.
+- Load admission. Immediate rejection with 16 active slots produced 287 HTTP 503s at 50 clients in 360 requests. Added 48 bounded waiting slots with a two-second deadline. The repeated 360-request level finished with zero errors and matching database counts.
+- Data construction. During source review, case names appeared in the session identifiers supplied to the evaluator. The evaluator ignored those fields, but the generator now uses opaque identifiers for synthetic calls. Re-running all three splits yielded the same decision matrices with unchanged ground-truth labels.
+
+- Container packaging. The first built image failed with PermissionError opening /app/scripts/__init__.py under UID 10001 because COPY preserved host owner-only permissions. Consolidating the allowlisted application files into one COPY with explicit read/traverse permissions fixed startup and reduced layers on the VFS driver. The non-root read-only Compose demo then verified 12 decisions, records and replays. Its measured process time was 2.919 s and Compose wall time was 22.240 s.
+- Fresh command. Running make run without a cache override failed because this environment's home uv cache is read-only. Make now defaults UV_CACHE_DIR to a project-local path. The exact, unprefixed make run command passed in 2.196 s wall in the immediate retest.
+
+- Independent safety review. A question containing “transfer fees may apply” counted as an affirmative notice, and a recognized balance phrase could hide an unsupported claim in the same clause. The evaluator now requires an affirmative complete notice clause and checks whole-clause coverage before granting a positive contextual result. Missing agent speech also produces unknown coverage. The fixes are recorded under evaluator version english-rules-1.1. REVIEW.md records the independently exercised cases.

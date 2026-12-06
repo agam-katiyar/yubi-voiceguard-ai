@@ -1,0 +1,15 @@
+*
+!requirements.lock
+!src
+!src/**
+!scripts
+!scripts/**
+!datasets
+!datasets/**
+!dashboard
+!dashboard/**
+!.streamlit
+!.streamlit/config.toml
+**/__pycache__/
+**/*.pyc
+

@@ -1,0 +1,211 @@
+{
+  "timestamp_utc": "2026-12-06T06:04:54.115068+00:00",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "affinity_vcpus": 3,
+    "cgroup_cpu_max": "200000 100000",
+    "cgroup_memory_max": "8589934592",
+    "memory_total": "10207456 kB"
+  },
+  "levels": [
+    {
+      "clients": 1,
+      "requests": 360,
+      "warmup": 12,
+      "wall_s": 2.557,
+      "status": {
+        "200": 360
+      },
+      "errors": 0,
+      "successful_rps": 140.791,
+      "attempted_rps": 140.791,
+      "success_latency_ms": {
+        "p50": 6.654,
+        "p95": 8.848,
+        "p99": 18.761
+      },
+      "all_latency_ms": {
+        "p50": 6.654,
+        "p95": 8.848,
+        "p99": 18.761
+      },
+      "mean_success_latency_ms": 7.065,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        372,
+        372
+      ],
+      "checkpoint_db_bytes": 540672,
+      "bytes_per_audit": 1453.4
+    },
+    {
+      "clients": 5,
+      "requests": 360,
+      "warmup": 12,
+      "wall_s": 1.1864,
+      "status": {
+        "200": 360
+      },
+      "errors": 0,
+      "successful_rps": 303.429,
+      "attempted_rps": 303.429,
+      "success_latency_ms": {
+        "p50": 7.313,
+        "p95": 41.683,
+        "p99": 185.316
+      },
+      "all_latency_ms": {
+        "p50": 7.313,
+        "p95": 41.683,
+        "p99": 185.316
+      },
+      "mean_success_latency_ms": 15.922,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        372,
+        372
+      ],
+      "checkpoint_db_bytes": 561152,
+      "bytes_per_audit": 1508.5
+    },
+    {
+      "clients": 10,
+      "requests": 360,
+      "warmup": 12,
+      "wall_s": 1.2713,
+      "status": {
+        "200": 360
+      },
+      "errors": 0,
+      "successful_rps": 283.173,
+      "attempted_rps": 283.173,
+      "success_latency_ms": {
+        "p50": 9.663,
+        "p95": 137.273,
+        "p99": 437.515
+      },
+      "all_latency_ms": {
+        "p50": 9.663,
+        "p95": 137.273,
+        "p99": 437.515
+      },
+      "mean_success_latency_ms": 33.627,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        372,
+        372
+      ],
+      "checkpoint_db_bytes": 561152,
+      "bytes_per_audit": 1508.5
+    },
+    {
+      "clients": 25,
+      "requests": 360,
+      "warmup": 12,
+      "wall_s": 1.4097,
+      "status": {
+        "200": 360
+      },
+      "errors": 0,
+      "successful_rps": 255.366,
+      "attempted_rps": 255.366,
+      "success_latency_ms": {
+        "p50": 40.335,
+        "p95": 262.904,
+        "p99": 1072.564
+      },
+      "all_latency_ms": {
+        "p50": 40.335,
+        "p95": 262.904,
+        "p99": 1072.564
+      },
+      "mean_success_latency_ms": 86.832,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        372,
+        372
+      ],
+      "checkpoint_db_bytes": 557056,
+      "bytes_per_audit": 1497.5
+    },
+    {
+      "clients": 50,
+      "requests": 360,
+      "warmup": 12,
+      "wall_s": 1.3643,
+      "status": {
+        "200": 360
+      },
+      "errors": 0,
+      "successful_rps": 263.872,
+      "attempted_rps": 263.872,
+      "success_latency_ms": {
+        "p50": 132.983,
+        "p95": 362.456,
+        "p99": 833.924
+      },
+      "all_latency_ms": {
+        "p50": 132.983,
+        "p95": 362.456,
+        "p99": 833.924
+      },
+      "mean_success_latency_ms": 170.19,
+      "events": {
+        "min": 9,
+        "mean": 22.25,
+        "max": 36
+      },
+      "request_bytes": {
+        "min": 1232,
+        "mean": 2667.8333333333335,
+        "max": 4149
+      },
+      "audits_and_ledger": [
+        372,
+        372
+      ],
+      "checkpoint_db_bytes": 557056,
+      "bytes_per_audit": 1497.5
+    }
+  ],
+  "request_samples": "benchmark.csv"
+}

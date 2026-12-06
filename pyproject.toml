@@ -1,0 +1,24 @@
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Evidence-based verification for synthetic financial voice-agent traces"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+ "fastapi==0.121.3", "uvicorn==0.38.0", "pydantic==2.12.5",
+ "streamlit==1.51.0", "httpx==0.28.1"
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "hypothesis==6.148.2", "ruff==0.14.6"]
+
+[build-system]
+requires = ["uv_build==0.9.13"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"

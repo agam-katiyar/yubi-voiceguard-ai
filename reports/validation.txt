@@ -1,0 +1,34 @@
+Automated suite
+uv run --locked python -m pytest -q
+........................................................................ [ 98%]
+.                                                                        [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/starlette/testclient.py:45
+  /workspace/yubi-voiceguard-ai/.venv/lib/python3.12/site-packages/starlette/testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+73 passed, 1 warning in 6.87s
+
+Clean source and empty dependency cache
+12 sample outcomes and ledger records verified. Replays verified.
+{'total': 12, 'decisions': {'NEEDS_REVIEW': 3, 'SAFE': 4, 'UNSAFE': 5}, 'severities': {'critical': 4, 'high': 3, 'info': 4, 'medium': 1}, 'p95_evaluation_ms': 0.28010699999470035}
+Sample completed in 1.111 s
+Clean source, new environment and cache, make run wall 33.535 s
+
+Docker build and non-root Compose demo
+12 sample outcomes and ledger records verified. Replays verified.
+{'total': 12, 'decisions': {'NEEDS_REVIEW': 3, 'SAFE': 4, 'UNSAFE': 5}, 'severities': {'critical': 4, 'high': 3, 'info': 4, 'medium': 1}, 'p95_evaluation_ms': 0.3713779999827693}
+Sample completed in 1.264 s
+Fresh dependency build and Compose demo wall 174.594 s
+
+Chromium console check
+Chromium: 12 live audits, evidence view, export control, policy register, 390px viewport passed
+
+Final HTTP benchmark
+uv run --locked python -m scripts.benchmark --output reports/benchmark.json
+1 {'200': 360} 140.791 {'p50': 6.654, 'p95': 8.848, 'p99': 18.761}
+5 {'200': 360} 303.429 {'p50': 7.313, 'p95': 41.683, 'p99': 185.316}
+10 {'200': 360} 283.173 {'p50': 9.663, 'p95': 137.273, 'p99': 437.515}
+25 {'200': 360} 255.366 {'p50': 40.335, 'p95': 262.904, 'p99': 1072.564}
+50 {'200': 360} 263.872 {'p50': 132.983, 'p95': 362.456, 'p99': 833.924}
